@@ -1,6 +1,6 @@
-Welcome to the storybook_ wiki. glyph editor is the plan text - image (ocr) - embeds - vectors = svg glyphs, images? gifs? small movies? 2d or 3d, books that generate a summary. of the scene, to build a scene since horse(stanford) animation. 
+## **Welcome to the storybook_ wiki. glyph editor is the plan text - image (ocr) - embeds - vectors = svg glyphs, images? gifs? small movies? 2d or 3d, books that generate a summary. of the scene, to build a scene since horse(stanford) animation. **
 
-qlora training for enhancing local llm with image training datasets. federal court ruling, can train on any books. turning dataset into a book...would be ideal.
+## **qlora training for enhancing local llm with image training datasets. federal court ruling, can train on any books. turning dataset into a book...would be ideal.**
 
 image training stuff. Individual Files in a Structured Directory:
 What it is: Storing each image as a separate file (e.g., JPEG, PNG) in a well-organized directory structure. Often, the directory name represents the image's label.
